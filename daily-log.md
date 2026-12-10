@@ -26,3 +26,18 @@
 - Practiced working with Jupyter Notebook.
 - Understood how to organize internship work in a GitHub repository.
 
+
+## Day 2 — 2026-12-10 (DS-M1-T02: Variables, Data Types & Operators)
+
+### Today's Work
+- Completed the 10 Python basics exercises in `month-1/week-1/day-02/python_basics.ipynb`, practising variables, data types, operators, string methods, slicing, and Boolean logic.
+- Learned how to format clean outputs with f-strings for the Introduction Card and GST Invoice Generator.
+- Explored how Python handles type casting and rounding—especially `round(2.5)` giving `2` (Banker's Rounding) and `bool("0")` returning `True`.
+
+### Challenges
+- At first it felt weird that `int(3.99)` gives `3` instead of `4`, and `round(2.5)` rounds down to `2` while `round(3.5)` rounds up to `4`.
+- Getting the parentheses right in the stipend eligibility condition so `and` and `or` evaluate in the intended order.
+
+### Questions
+- When working with money or invoices in real projects, is `float` with `:.2f` good enough or should we use Python's `decimal` module?
+
