@@ -41,3 +41,16 @@
 ### Questions
 - When working with money or invoices in real projects, is `float` with `:.2f` good enough or should we use Python's `decimal` module?
 
+  ## Day 3 - 2026-12-11 (DS-M1-T03: Control Flow)
+
+### Today's Work
+- Completed all 10 exercises in `month-1/week-1/day-03/control_flow.ipynb`.
+- Practised `if`, `elif`, `else`, `for` loops, `while` loops, and `break` through tasks like Grade Calculator, BMI Category, DataScience, Multiplication Table, Prime Numbers, Digit Operations, Number Guessing Game, Star Pattern, Electricity Bill, and ATM Simulator.
+
+### Challenges
+- Initially mixed up the order of `if` and `elif` conditions in Grade Calculator and DataScience.
+- Took some time to understand how `while` loop extracts digits using `% 10` and `// 10`, and how spaces work in the star pyramid.
+
+### Questions
+- What happens if a user enters text instead of a number in `int(input())`, and how can we handle that without an error?
+
