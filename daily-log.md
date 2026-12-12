@@ -54,3 +54,20 @@
 ### Questions
 - What happens if a user enters text instead of a number in `int(input())`, and how can we handle that without an error?
 
+
+## Day 4 – December 12, 2026
+**Topic:** Data Structures – Lists, Tuples, Sets & Dictionaries (`DS-M1-T04`)
+
+### What I Completed Today
+- Completed all 10 exercises covering Python's core data structures: Lists, Tuples, Sets, and Dictionaries.
+- Practiced list operations (loops for min/max/sum, removing duplicates while keeping order) and built a word frequency counter using dictionaries.
+- Worked on set operations (union, intersection, difference), tuple unpacking for city coordinates, student marks analytics, dictionary inversion, a basic inventory management system, and matrix transposition using both loops and `zip()`.
+- Reflected on real-world use cases for each data structure.
+
+### Challenges Faced
+- Inverting a dictionary when multiple students belong to the same city required storing values as lists instead of overwriting keys.
+- Understanding how `zip(*matrix)` unpacks rows to transpose a nested list took a little practice.
+
+### Questions or Doubts
+- None for today; ready to move on to the next module.
+
