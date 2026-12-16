@@ -71,3 +71,15 @@
 ### Questions or Doubts
 - None for today; ready to move on to the next module.
 
+- ## Day 5 – December 16, 2026
+**Topic:** Skills & Week 1 Reflection (`what_i_know_and_learn.ipynb`)
+
+### What I Completed Today
+- Created `what_i_know_and_learn.ipynb` summarizing my technical background, projects, and Week 1 learnings (control flow, lists, tuples, sets, and dictionaries).
+- Wrote a Python progress tracker script using lists, dictionaries, and loops to summarize my Week 1 tasks.
+
+
+### Questions or Doubts
+- None for today; Week 1 tasks are complete.
+
+
