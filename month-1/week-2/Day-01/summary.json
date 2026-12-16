@@ -1,0 +1,22 @@
+{
+  "total_revenue_by_category": {
+    "Electronics": 4104450.0,
+    "Furniture": 3106000.0,
+    "Accessories": 49200.0,
+    "Stationery": 34100.0
+  },
+  "total_revenue_by_city": {
+    "Mumbai": 1479000.0,
+    "Pune": 1719850.0,
+    "Delhi": 789850.0,
+    "Nagpur": 2597000.0,
+    "Nashik": 708050.0
+  },
+  "average_order_value_by_city": {
+    "Mumbai": 51000.0,
+    "Pune": 63698.15,
+    "Delhi": 24682.81,
+    "Nagpur": 63341.46,
+    "Nashik": 19668.06
+  }
+}

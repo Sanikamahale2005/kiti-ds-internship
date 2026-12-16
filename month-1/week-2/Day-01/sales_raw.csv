@@ -1,0 +1,201 @@
+order_id,date,product,category,quantity,unit_price,city
+ORD-1001,2026-12-20,Keyboard,Electronics,5,1200,Pune
+ORD-1002,2026-12-11,Laptop,Electronics,10,55000,Mumbai
+ORD-1003,2026-12-03,Mouse,Electronics,7,650,Nashik
+ORD-1004,2026-12-08,Mouse,Electronics,8,650,Delhi
+ORD-1005,2026-12-04,Gel Pen Set,Stationery,3,150,Mumbai
+ORD-1006,2026-12-25,Keyboard,Electronics,1,1200,Nashik
+ORD-1007,2026-12-27,Office Chair,Furniture,3,7500,Mumbai
+ORD-1008,2026-12-18,Water Bottle,Accessories,9,400,Pune
+ORD-1009,2026-12-12,Notebook Pack,Stationery,7,250,Delhi
+ORD-1010,2026-12-20,Notebook Pack,Stationery,3,250,Pune
+ORD-1011,2026-12-22,Keyboard,Electronics,2,1200,Nagpur
+ORD-1012,2026-12-05,Mouse,Electronics,7,650,Nagpur
+ORD-1013,2026-12-11,Notebook Pack,Stationery,1,250,Nagpur
+ORD-1014,2026-12-22,Laptop,Electronics,8,55000,Delhi
+ORD-1015,2026-12-20,Water Bottle,Accessories,,400,Pune
+ORD-1016,2026-12-19,Office Chair,Furniture,5,7500,Pune
+ORD-1017,2026-12-18,Notebook Pack,Stationery,5,250,Nagpur
+ORD-1018,2026-12-03,Study Desk,Furniture,5,11000,Nashik
+ORD-1019,2026-12-14,Notebook Pack,Stationery,5,250,Pune
+ORD-1020,2026-12-25,Laptop,Electronics,10,55000,Mumbai
+ORD-1021,2026-12-11,Laptop,Electronics,9,55000,Nashik
+ORD-1022,2026-12-26,Study Desk,Furniture,five,11000,Nashik
+ORD-1023,2026-12-10,Study Desk,Furniture,10,11000,Mumbai
+ORD-1024,2026-12-04,Study Desk,Furniture,2,11000,Pune
+ORD-1025,2026-12-23,Gel Pen Set,Stationery,8,150,Pune
+ORD-1026,2026-12-20,Laptop,Electronics,10,55000,Nashik
+ORD-1027,2026-12-25,Laptop,Electronics,8,-500,Nashik
+ORD-1028,2026-12-10,Gel Pen Set,Stationery,1,150,Pune
+ORD-1029,2026-12-06,Laptop,Electronics,4,55000,Nagpur
+ORD-1030,2026-12-14,Study Desk,Furniture,,11000,Pune
+ORD-1031,2026-12-27,Notebook Pack,Stationery,2,250,Nagpur
+ORD-1032,2026-12-02,Notebook Pack,Stationery,6,250,Delhi
+ORD-1033,2026-12-14,Gel Pen Set,Stationery,3,abc,Nashik
+ORD-1034,2026-12-04,Office Chair,Furniture,4,7500,Mumbai
+ORD-1035,2026-12-23,Mouse,Electronics,5,650,Delhi
+ORD-1036,2026-12-25,Keyboard,Electronics,10,1200,Pune
+ORD-1037,2026-12-14,Water Bottle,Accessories,10,400,Mumbai
+ORD-1038,2026-12-16,Mouse,Electronics,10,650,Nagpur
+ORD-1039,2026-12-20,Laptop,Electronics,3,55000,Nashik
+ORD-1040,2026-12-06,Gel Pen Set,Stationery,1,150,
+ORD-1041,2026-12-26,Notebook Pack,Stationery,1,250,Pune
+ORD-1042,2026-12-16,Water Bottle,Accessories,7,400,Nagpur
+ORD-1043,2026-12-12,Mouse,Electronics,5,650,Delhi
+ORD-1044,2026-12-03,Keyboard,Electronics,five,1200,Delhi
+ORD-1045,2026-12-10,Notebook Pack,Stationery,,250,Delhi
+ORD-1046,2026-12-07,Office Chair,Furniture,1,7500,Pune
+ORD-1047,2026-12-25,Gel Pen Set,Stationery,5,150,Mumbai
+ORD-1048,2026-12-16,Laptop,Electronics,1,55000,Nashik
+ORD-1049,2026-12-20,Gel Pen Set,Stationery,9,150,Pune
+ORD-1050,2026-12-07,Notebook Pack,Stationery,8,250,Delhi
+ORD-1051,2026-12-11,Notebook Pack,Stationery,6,250,Nashik
+ORD-1052,2026-12-06,Keyboard,Electronics,9,1200,Nagpur
+ORD-1053,2026-12-16,Keyboard,Electronics,1,1200,Nashik
+ORD-1054,2026-12-11,Office Chair,Furniture,3,-500,Pune
+ORD-1055,2026-12-11,Laptop,Electronics,0,55000,Nashik
+ORD-1056,2026-12-27,Notebook Pack,Stationery,7,250,Nagpur
+ORD-1057,2026-12-13,Study Desk,Furniture,3,11000,Delhi
+ORD-1058,2026-12-15,Water Bottle,Accessories,2,400,Pune
+ORD-1059,2026-12-08,Water Bottle,Accessories,3,400,Delhi
+ORD-1060,2026-12-14,Notebook Pack,Stationery,,250,Pune
+ORD-1061,2026-12-14,Study Desk,Furniture,8,11000,Pune
+ORD-1062,2026-12-17,Notebook Pack,Stationery,4,250,Pune
+ORD-1063,2026-12-22,Notebook Pack,Stationery,1,250,Nagpur
+ORD-1064,2026-12-14,Notebook Pack,Stationery,6,250,Pune
+ORD-1065,2026-12-02,Mouse,Electronics,5,650,Delhi
+ORD-1066,2026-12-22,Mouse,Electronics,five,650,Nashik
+ORD-1067,2026-12-23,Gel Pen Set,Stationery,2,150,Delhi
+ORD-1068,2026-12-23,Mouse,Electronics,8,650,Nagpur
+ORD-1069,2026-12-06,Gel Pen Set,Stationery,10,150,Mumbai
+ORD-1070,2026-12-01,Laptop,Electronics,1,55000,Pune
+ORD-1071,2026-12-26,Gel Pen Set,Stationery,4,150,Pune
+ORD-1072,2026-12-02,Water Bottle,Accessories,4,400,Nagpur
+ORD-1073,2026-12-26,Mouse,Electronics,5,650,Nashik
+ORD-1074,2026-12-06,Gel Pen Set,Stationery,10,150,Pune
+ORD-1075,2026-12-22,Mouse,Electronics,,650,Mumbai
+ORD-1076,2026-12-23,Mouse,Electronics,2,650,Mumbai
+ORD-1077,2026-12-28,Study Desk,Furniture,2,11000,Nashik
+ORD-1078,2026-12-24,Laptop,Electronics,8,55000,Pune
+ORD-1079,2026-12-13,Gel Pen Set,Stationery,3,150,Mumbai
+ORD-1080,2026-12-03,Water Bottle,Accessories,7,400,
+ORD-1081,2026-12-23,Laptop,Electronics,1,-500,Mumbai
+ORD-1082,2026-12-23,Office Chair,Furniture,8,7500,Delhi
+ORD-1083,2026-12-17,Office Chair,Furniture,4,7500,Pune
+ORD-1084,2026-12-28,Notebook Pack,Stationery,7,250,Pune
+ORD-1085,2026-12-09,Gel Pen Set,Stationery,4,150,Nagpur
+ORD-1086,2026-12-04,Mouse,Electronics,7,650,Nashik
+ORD-1087,2026-12-01,Notebook Pack,Stationery,8,250,Nagpur
+ORD-1088,2026-12-19,Notebook Pack,Stationery,five,250,Mumbai
+ORD-1089,2026-12-01,Study Desk,Furniture,2,11000,Nagpur
+ORD-1090,2026-12-17,Office Chair,Furniture,,7500,Mumbai
+ORD-1091,2026-12-06,Water Bottle,Accessories,6,400,Pune
+ORD-1092,2026-12-14,Laptop,Electronics,5,55000,Pune
+ORD-1093,2026-12-25,Keyboard,Electronics,4,1200,Mumbai
+ORD-1094,2026-12-05,Gel Pen Set,Stationery,4,150,Delhi
+ORD-1095,2026-12-13,Water Bottle,Accessories,4,400,Nashik
+ORD-1096,2026-12-18,Keyboard,Electronics,3,1200,Mumbai
+ORD-1097,2026-12-03,Gel Pen Set,Stationery,9,150,Pune
+ORD-1098,2026-12-26,Gel Pen Set,Stationery,9,150,Nagpur
+ORD-1099,2026-12-05,Mouse,Electronics,1,abc,Nagpur
+ORD-1100,2026-12-28,Gel Pen Set,Stationery,9,150,Pune
+ORD-1101,2026-12-25,Laptop,Electronics,4,55000,Nagpur
+ORD-1102,2026-12-26,Notebook Pack,Stationery,8,250,Mumbai
+ORD-1103,2026-12-19,Study Desk,Furniture,6,11000,Pune
+ORD-1104,2026-12-10,Notebook Pack,Stationery,2,250,Nagpur
+ORD-1105,2026-12-03,Keyboard,Electronics,,1200,Pune
+ORD-1106,2026-12-14,Office Chair,Furniture,4,7500,Delhi
+ORD-1107,2026-12-28,Laptop,Electronics,6,55000,Delhi
+ORD-1108,2026-12-18,Gel Pen Set,Stationery,9,-500,Pune
+ORD-1109,2026-12-25,Mouse,Electronics,9,650,Nashik
+ORD-1110,2026-12-23,Study Desk,Furniture,five,11000,Nagpur
+ORD-1111,2026-12-24,Notebook Pack,Stationery,2,250,Pune
+ORD-1112,2026-12-25,Notebook Pack,Stationery,6,250,Pune
+ORD-1113,2026-12-16,Notebook Pack,Stationery,5,250,Delhi
+ORD-1114,2026-12-27,Water Bottle,Accessories,2,400,Pune
+ORD-1115,2026-12-06,Notebook Pack,Stationery,9,250,Nashik
+ORD-1116,2026-12-17,Gel Pen Set,Stationery,8,150,Nashik
+ORD-1117,2026-12-15,Water Bottle,Accessories,10,400,Nagpur
+ORD-1118,2026-12-14,Laptop,Electronics,4,55000,Mumbai
+ORD-1119,2026-12-18,Notebook Pack,Stationery,7,250,Delhi
+ORD-1120,2026-12-03,Water Bottle,Accessories,,400,Delhi
+ORD-1121,2026-12-18,Study Desk,Furniture,9,11000,Nashik
+ORD-1122,2026-12-20,Office Chair,Furniture,3,7500,Mumbai
+ORD-1123,2026-12-14,Mouse,Electronics,7,650,Mumbai
+ORD-1124,2026-12-07,Laptop,Electronics,8,55000,Nagpur
+ORD-1125,2026-12-27,Office Chair,Furniture,4,7500,Mumbai
+ORD-1126,2026-12-25,Notebook Pack,Stationery,7,250,Mumbai
+ORD-1127,2026-12-16,Water Bottle,Accessories,9,400,Mumbai
+ORD-1128,2026-12-18,Laptop,Electronics,1,55000,Nashik
+ORD-1129,2026-12-15,Laptop,Electronics,9,55000,Nashik
+ORD-1130,2026-12-06,Gel Pen Set,Stationery,6,150,Nashik
+ORD-1131,2026-12-22,Notebook Pack,Stationery,7,250,Mumbai
+ORD-1132,2026-12-04,Keyboard,Electronics,five,1200,Mumbai
+ORD-1133,2026-12-01,Laptop,Electronics,10,55000,Nagpur
+ORD-1134,2026-12-05,Keyboard,Electronics,3,1200,Mumbai
+ORD-1135,2026-12-10,Keyboard,Electronics,,1200,Nashik
+ORD-1136,2026-12-02,Study Desk,Furniture,6,11000,Mumbai
+ORD-1137,2026-12-25,Office Chair,Furniture,8,7500,Mumbai
+ORD-1138,2026-12-14,Water Bottle,Accessories,8,400,Nashik
+ORD-1139,2026-12-01,Water Bottle,Accessories,2,400,Pune
+ORD-1140,2026-12-23,Water Bottle,Accessories,10,400,Delhi
+ORD-1141,2026-12-28,Laptop,Electronics,3,55000,Nagpur
+ORD-1142,2026-12-02,Gel Pen Set,Stationery,7,150,Mumbai
+ORD-1143,2026-12-25,Keyboard,Electronics,5,1200,Delhi
+ORD-1144,2026-12-16,Water Bottle,Accessories,3,400,Mumbai
+ORD-1145,2026-12-21,Study Desk,Furniture,9,11000,Nashik
+ORD-1146,2026-12-27,Mouse,Electronics,2,650,Mumbai
+ORD-1147,2026-12-07,Water Bottle,Accessories,9,400,Pune
+ORD-1148,2026-12-25,Water Bottle,Accessories,3,400,Mumbai
+ORD-1149,2026-12-24,Notebook Pack,Stationery,6,250,Mumbai
+ORD-1150,2026-12-24,Water Bottle,Accessories,,400,Pune
+ORD-1151,2026-12-23,Notebook Pack,Stationery,1,250,Pune
+ORD-1152,2026-12-27,Office Chair,Furniture,5,7500,Pune
+ORD-1153,2026-12-18,Notebook Pack,Stationery,6,250,Delhi
+ORD-1154,2026-12-20,Mouse,Electronics,five,650,Nashik
+ORD-1155,2026-12-16,Keyboard,Electronics,5,1200,Nashik
+ORD-1156,2026-12-10,Laptop,Electronics,6,55000,Nagpur
+ORD-1157,2026-12-15,Laptop,Electronics,5,55000,Delhi
+ORD-1158,2026-12-17,Gel Pen Set,Stationery,1,150,Nagpur
+ORD-1159,2026-12-11,Study Desk,Furniture,3,11000,Nagpur
+ORD-1160,2026-12-12,Notebook Pack,Stationery,10,250,
+ORD-1161,2026-12-05,Keyboard,Electronics,3,1200,Nagpur
+ORD-1162,2026-12-23,Office Chair,Furniture,9,-500,Delhi
+ORD-1163,2026-12-04,Water Bottle,Accessories,5,400,Nashik
+ORD-1164,2026-12-19,Keyboard,Electronics,7,1200,Nashik
+ORD-1165,2026-12-12,Notebook Pack,Stationery,,250,Mumbai
+ORD-1166,2026-12-02,Mouse,Electronics,4,650,Mumbai
+ORD-1167,2026-12-08,Notebook Pack,Stationery,4,250,Delhi
+ORD-1168,2026-12-05,Laptop,Electronics,9,55000,Pune
+ORD-1169,2026-12-28,Office Chair,Furniture,1,7500,Pune
+ORD-1170,2026-12-14,Water Bottle,Accessories,6,400,Mumbai
+ORD-1171,2026-12-26,Water Bottle,Accessories,6,400,Nagpur
+ORD-1172,2026-12-05,Water Bottle,Accessories,8,400,Mumbai
+ORD-1173,2026-12-09,Laptop,Electronics,8,55000,Nagpur
+ORD-1174,2026-12-25,Mouse,Electronics,3,650,Nagpur
+ORD-1175,2026-12-28,Keyboard,Electronics,7,1200,Delhi
+ORD-1176,2026-12-21,Office Chair,Furniture,five,7500,Mumbai
+ORD-1177,2026-12-06,Keyboard,Electronics,7,1200,Pune
+ORD-1178,2026-12-14,Laptop,Electronics,3,55000,Pune
+ORD-1179,2026-12-09,Study Desk,Furniture,2,11000,Nagpur
+ORD-1180,2026-12-17,Keyboard,Electronics,,1200,Mumbai
+ORD-1181,2026-12-13,Gel Pen Set,Stationery,7,150,Mumbai
+ORD-1182,2026-12-26,Notebook Pack,Stationery,7,250,Pune
+ORD-1183,2026-12-05,Study Desk,Furniture,3,11000,Nashik
+ORD-1184,2026-12-13,Mouse,Electronics,10,650,Mumbai
+ORD-1185,2026-12-10,Laptop,Electronics,9,55000,Nashik
+ORD-1186,2026-12-17,Office Chair,Furniture,2,7500,Mumbai
+ORD-1187,2026-12-10,Water Bottle,Accessories,6,400,Delhi
+ORD-1188,2026-12-16,Office Chair,Furniture,4,7500,Nashik
+ORD-1189,2026-12-20,Laptop,Electronics,4,-500,Pune
+ORD-1190,2026-12-25,Study Desk,Furniture,3,11000,Nagpur
+ORD-1191,2026-12-08,Laptop,Electronics,1,55000,Pune
+ORD-1192,2026-12-15,Office Chair,Furniture,10,7500,Nashik
+ORD-1193,2026-12-17,Water Bottle,Accessories,8,400,Nashik
+ORD-1194,2026-12-23,Keyboard,Electronics,1,1200,Delhi
+ORD-1195,2026-12-25,Notebook Pack,Stationery,,250,Nagpur
+ORD-1196,2026-12-19,Gel Pen Set,Stationery,8,150,Nagpur
+ORD-1197,2026-12-24,Water Bottle,Accessories,10,400,Delhi
+ORD-1198,2026-12-23,Mouse,Electronics,five,650,Nagpur
+ORD-1199,2026-12-02,Water Bottle,Accessories,7,400,Delhi
+ORD-1200,2026-12-09,Laptop,Electronics,8,55000,
