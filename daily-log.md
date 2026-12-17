@@ -79,7 +79,18 @@
 - Wrote a Python progress tracker script using lists, dictionaries, and loops to summarize my Week 1 tasks.
 
 
-### Questions or Doubts
+#### Questions or Doubts
 - None for today; Week 1 tasks are complete.
+
+- ## Day 05 - 2026-12-16 (Task ID: DS-M1-T07)
+- **Topic:** File Handling & Exceptions (Text, CSV, JSON, Try-Except)
+-
+
+- **Completed:**
+  - Generated 200 raw sales records with intentional anomalies in `sales_raw.csv`.
+  - Built and executed `clean_sales.py` to validate data, handle exceptions, and separate valid records into `sales_clean.csv` and invalid records with reasons into `sales_rejected.csv`.
+  - Aggregated category-wise and city-wise revenue metrics into `summary.json` and logged execution timestamps into `run_log.txt`.
+  - Completed hands-on exercises for Text (`r`, `w`, `a`), CSV, JSON, and Exception Handling (`FileNotFoundError`, `ValueError`, `ZeroDivisionError`) in `file_handling.ipynb`.
+
 
 
