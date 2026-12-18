@@ -92,5 +92,28 @@
   - Aggregated category-wise and city-wise revenue metrics into `summary.json` and logged execution timestamps into `run_log.txt`.
   - Completed hands-on exercises for Text (`r`, `w`, `a`), CSV, JSON, and Exception Handling (`FileNotFoundError`, `ValueError`, `ZeroDivisionError`) in `file_handling.ipynb`.
 
+## Day 09 - DS-M1-T09: NumPy I (Arrays, Indexing & Vectorisation)
+**Date:** December 18, 2026
+
+### Work Completed
+- Created `month-1/week-2/day-09/numpy_basics.ipynb` covering all 7 parts (A–G).
+- Implemented array creation (`arange`, `zeros`, `eye`, `linspace`, `rng.integers`) and inspected `shape`, `ndim`, `dtype`, and `size`.
+- Performed 2D indexing, slicing, fancy indexing (corners), and boolean masking on a 6x6 matrix.
+- Demonstrated array manipulation (`reshape`, `flatten`, `ravel`, `transpose`, `concatenate`, `vstack`, `hstack`, `split`).
+- Verified memory behavior of views vs. copies using slicing and `.copy()`.
+- Benchmarked Python loops vs. list comprehension vs. NumPy vectorization on 1,000,000 random numbers using `time.perf_counter()`.
+- Simulated and analyzed 365 days of Mumbai temperature data (`rng.normal`, `argmax`, `argmin`, boolean masking, and 7-day rolling average with `np.convolve`).
+- Added conceptual explanations in Markdown for all 10 required questions.
+
+### Challenges Faced
+- Keeping track of 0-based indexing while extracting specific rows, columns, and the central 2x2 block.
+- Remembering which array manipulation operations return a view vs. a copy.
+
+### Concepts Understood
+- Why NumPy arrays are faster than Python lists (C-level execution, contiguous memory, homogeneous dtype).
+- Difference between modifying a view (affects original) and a copy (independent).
+- Using `np.argmax()`, `np.argmin()`, boolean masking, and `np.convolve()` for data analysis.
+
+
 
 

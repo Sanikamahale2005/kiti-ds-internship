@@ -30,3 +30,5 @@ I am currently undertaking a 12-week Data Science Internship at Kumar Infotec.
 - `daily-log.md` – Daily learning progress.
 - `notes/` – Learning notes and concepts.
 - `month-1/` – Monthly internship tasks and projects.
+
+  **Week 2 – Day 09 (DS-M1-T09):** Completed `numpy_basics.ipynb` covering NumPy array creation, indexing & slicing, reshaping, views vs. copies, vectorization benchmarks, Mumbai temperature analysis, and conceptual Markdown notes.
