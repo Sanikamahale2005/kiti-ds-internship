@@ -116,4 +116,10 @@
 
 
 
+## Date: December 19, 2026
 
+### What I Completed Today
+- **Exercise 4 (Dice Roll Simulation):** Simulated rolling two six-sided dice 100,000 times using NumPy, calculated the sum, estimated simulated probabilities, compared them with theoretical probabilities in a formatted table, and explained why small differences occur (randomness / Law of Large Numbers).
+- **Exercise 5 (Monte Carlo Simulation – Estimating π):** Estimated π using random points inside a unit square and quarter circle across multiple sample sizes (100 to 1,000,000), calculated the absolute error, and observed how accuracy improves as the number of points increases.
+- **Exercise 6 (Correlation – Study Hours vs Exam Scores):** Generated a synthetic dataset of 100 students, calculated the correlation coefficient using `np.corrcoef()`, and interpreted the strong positive relationship between study hours and exam scores.
+- **Exercise 7 (Matrix Mathematics – Store Revenue Analysis):** Understood the logic and concepts behind using matrix multiplication (`@`) to calculate revenue across 4 stores and 3 products.
