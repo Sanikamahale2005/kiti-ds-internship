@@ -1,0 +1,58 @@
+==================================================
+RETAIL SALES ANALYSIS REPORT - 2025
+==================================================
+
+DATA SUMMARY
+Total Records: 2000
+Valid Records: 1960
+Rejected Records: 40
+
+SALES SUMMARY
+Total Revenue: INR 92,706,205.67
+Average Order Value: INR 47,299.08
+
+REVENUE BY CATEGORY
+Clothing: INR 2,100,203.20
+Furniture: INR 21,916,302.53
+Electronics: INR 67,997,404.43
+Stationery: INR 79,688.71
+Grocery: INR 612,606.80
+
+REVENUE BY CITY
+Mumbai: INR 11,222,426.88
+Delhi: INR 11,860,884.06
+Pune: INR 14,127,030.29
+Thane: INR 11,293,422.56
+Nagpur: INR 11,418,698.02
+Bangalore: INR 11,935,567.79
+Hyderabad: INR 11,293,142.31
+Nashik: INR 9,555,033.76
+
+TOP 5 PRODUCTS
+1. Laptop: INR 39,168,520.64
+2. Sofa: INR 16,669,649.38
+3. TV: INR 15,640,313.00
+4. Mobile: INR 13,188,570.79
+5. Table: INR 3,522,373.33
+
+MONTHLY SALES TREND
+January: INR 4,352,205.62
+February: INR 6,407,034.37
+March: INR 8,433,642.80
+April: INR 7,907,946.17
+May: INR 7,313,063.80
+June: INR 10,389,111.68
+July: INR 6,467,370.38
+August: INR 9,331,103.33
+September: INR 7,081,595.37
+October: INR 10,462,693.43
+November: INR 5,471,887.42
+December: INR 9,088,551.30
+
+BEST PERFORMING MONTH
+Month: October
+Revenue: INR 10,462,693.43
+
+==================================================
+End of Report
+==================================================

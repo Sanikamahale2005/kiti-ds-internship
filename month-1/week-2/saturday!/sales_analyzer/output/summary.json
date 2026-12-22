@@ -1,0 +1,48 @@
+{
+    "year": 2025,
+    "total_records": 2000,
+    "valid_records": 1960,
+    "rejected_records": 40,
+    "total_revenue": 92706205.67,
+    "revenue_by_category": {
+        "Clothing": 2100203.2,
+        "Furniture": 21916302.53,
+        "Electronics": 67997404.43,
+        "Stationery": 79688.71,
+        "Grocery": 612606.8
+    },
+    "revenue_by_city": {
+        "Mumbai": 11222426.88,
+        "Delhi": 11860884.06,
+        "Pune": 14127030.29,
+        "Thane": 11293422.56,
+        "Nagpur": 11418698.02,
+        "Bangalore": 11935567.79,
+        "Hyderabad": 11293142.31,
+        "Nashik": 9555033.76
+    },
+    "top_products": {
+        "Laptop": 39168520.64,
+        "Sofa": 16669649.38,
+        "TV": 15640313.0,
+        "Mobile": 13188570.79,
+        "Table": 3522373.33
+    },
+    "monthly_revenue": {
+        "January": 4352205.62,
+        "February": 6407034.37,
+        "March": 8433642.8,
+        "April": 7907946.17,
+        "May": 7313063.8,
+        "June": 10389111.68,
+        "July": 6467370.38,
+        "August": 9331103.33,
+        "September": 7081595.37,
+        "October": 10462693.43,
+        "November": 5471887.42,
+        "December": 9088551.3
+    },
+    "best_month": "October",
+    "best_month_revenue": 10462693.43,
+    "average_order_value": 47299.08
+}
