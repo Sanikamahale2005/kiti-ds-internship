@@ -123,3 +123,39 @@
 - **Exercise 5 (Monte Carlo Simulation – Estimating π):** Estimated π using random points inside a unit square and quarter circle across multiple sample sizes (100 to 1,000,000), calculated the absolute error, and observed how accuracy improves as the number of points increases.
 - **Exercise 6 (Correlation – Study Hours vs Exam Scores):** Generated a synthetic dataset of 100 students, calculated the correlation coefficient using `np.corrcoef()`, and interpreted the strong positive relationship between study hours and exam scores.
 - **Exercise 7 (Matrix Mathematics – Store Revenue Analysis):** Understood the logic and concepts behind using matrix multiplication (`@`) to calculate revenue across 4 stores and 3 products.
+
+## Day 13 – 23 December 2026
+
+**Task ID:** DS-M1-T13
+
+**Task:** Pandas Manipulation – GroupBy, Apply & Pivot Tables
+
+### Work Completed
+- Analyzed the Sample Superstore dataset.
+- Completed all 12 business analysis questions.
+- Performed regional, product and category analysis.
+- Analyzed discounts and loss-making sub-categories.
+- Calculated monthly sales trends and YoY growth.
+- Identified top customers and shipping performance.
+- Created pivot tables and customer segment analysis.
+
+### Concepts Learned
+- GroupBy and named aggregation
+- Pivot tables
+- Boolean filtering
+- Discount binning using pd.cut()
+- Date handling using datetime
+- pct_change(), nunique() and idxmax()
+
+### Key Findings
+- November had the highest average monthly sales.
+- West was the most profitable region.
+- Copiers generated the highest sub-category profit.
+- Tables recorded the largest overall loss.
+
+### Challenges
+- Understanding discount bin boundaries.
+- Counting unique orders instead of product rows.
+- Calculating year-over-year growth corr.
+
+**Status:** Completed
