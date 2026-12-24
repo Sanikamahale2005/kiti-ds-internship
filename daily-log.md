@@ -159,3 +159,20 @@
 - Calculating year-over-year growth corr.
 
 **Status:** Completed
+## Day 14 - Data Cleaning
+Date: 24 December 2026
+
+### Completed
+- Data profiling and missing value analysis.
+- Age, Embarked and Cabin cleaning.
+- Fare outlier detection using IQR.
+- Feature creation and data type conversion.
+- Cleaning log and cleaned CSV export.
+- Reusable clean_titanic() function.
+
+### Challenges
+- Selecting the best age imputation strategy.
+- Deciding whether to remove or retain outliers.
+
+### Doubts
+- When should valid outliers be removed or transformed?
