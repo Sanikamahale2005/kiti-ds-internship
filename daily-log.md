@@ -173,6 +173,27 @@ Date: 24 December 2026
 ### Challenges
 - Selecting the best age imputation strategy.
 - Deciding whether to remove or retain outliers.
+## Day 15 – 26 December 2026
+
+**Task:** DS-M1-T15 – Combining & Reshaping Data
+
+### Completed
+- Loaded and inspected six Olist datasets.
+- Created a relationship diagram.
+- Created order-level and item-level tables using merge.
+- Identified unmatched order and payment records.
+- Converted timestamps and calculated delivery days and late deliveries.
+- Calculated monthly orders, revenue and 3-month rolling averages.
+- Identified the top 10 product categories and states.
+- Converted wide data into long format using melt.
+- Saved the processed order-level CSV (22.40 MB).
+- Restarted the kernel and verified notebook execution.
+
 
 ### Doubts
-- When should valid outliers be removed or transformed?
+- No pending doubts at the time of submission.
+
+### AI Assistance
+I used ChatGPT for step-by-step guidance, code examples, debugging and Markdown explanations. I executed and verified the code in JupyterLab.
+
+**Status:** Completed
