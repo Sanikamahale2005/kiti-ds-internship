@@ -197,3 +197,36 @@ Date: 24 December 2026
 I used ChatGPT for step-by-step guidance, code examples, debugging and Markdown explanations. I executed and verified the code in JupyterLab.
 
 **Status:** Completed
+
+
+
+## Day 16 – Visualisation with Matplotlib
+
+**Date:** 28 December 2026  
+**Task ID:** DS-M1-T16  
+**Dataset:** Sample Superstore
+
+### Tasks Completed
+
+- Created a monthly sales line chart with a 3-month rolling average.
+- Created a sorted horizontal bar chart highlighting loss-making sub-categories in red.
+- Compared normal and logarithmic histograms for order sales distribution.
+- Created a scatter plot of discount against profit with category-wise colours.
+- Created a grouped bar chart comparing regional sales across categories.
+- Combined four charts into a 2×2 dashboard with an overall title.
+- Created bad and corrected bar charts to understand misleading visualisations.
+
+### Concepts Learned
+
+- Matplotlib Object-Oriented API
+- Line, Bar, Histogram and Scatter Plots
+- Monthly Resampling and Rolling Average
+- Normal and Logarithmic Scales
+- Subplots and Dashboard Creation
+- Chart Formatting and Honest Data Visualisation
+- Saving Charts as PNG Files
+
+
+### AI Assistance Declaration
+
+Used ChatGPT for concept explanations and observation drafting.
