@@ -230,3 +230,26 @@ I used ChatGPT for step-by-step guidance, code examples, debugging and Markdown 
 ### AI Assistance Declaration
 
 Used ChatGPT for concept explanations and observation drafting.
+
+## Day 17 – 29 December 2026
+
+**Task:** DS-M1-T17 – Seaborn & Data Storytelling
+
+### What I completed today
+
+- Used the cleaning function from Day 14 to prepare the Titanic dataset.
+- Created histograms, box plots, count plots and bar plots using Seaborn.
+- Analysed survival rates based on gender, passenger class, embarkation port, family status and title.
+- Used catplot to compare passenger class and gender together.
+- Created age groups using `pd.cut()` and analysed their survival rates.
+- Created a correlation heatmap to understand relationships between features.
+- Selected five charts and wrote a short data story about Titanic survival.
+
+### Questions or doubts
+
+- How do we choose the best chart for different types of data?
+- How can we make data stories more effective for business decisions?
+
+### Key learning
+
+Today I learned that data visualisation is not just about creating charts. It is also about understanding patterns, explaining findings and presenting them in a meaningful way.
