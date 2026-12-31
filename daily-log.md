@@ -253,3 +253,50 @@ Used ChatGPT for concept explanations and observation drafting.
 ### Key learning
 
 Today I learned that data visualisation is not just about creating charts. It is also about understanding patterns, explaining findings and presenting them in a meaningful way.
+
+## Day 19 – Descriptive Statistics
+
+**Date:** 31 December 2026
+**Task ID:** DS-M1-T19
+**Week:** 4
+**Status:** Completed
+
+### Tasks Completed
+
+- Calculated 10 descriptive statistics using Pandas.
+- Created a custom stats_utils.py module.
+- Compared custom statistical results with Pandas.
+- Plotted histograms with mean and median lines.
+- Compared student scores by gender, lunch type
+  and test preparation course.
+- Created Pearson and Spearman correlation heatmaps.
+- Demonstrated nonlinear relationships using y = x².
+- Explained correlation vs causation with three
+  everyday Indian examples.
+
+### What I Learned
+
+- Mean, median, mode and measures of dispersion.
+- Skewness and kurtosis.
+- Creating and importing custom Python modules.
+- Pearson and Spearman correlation.
+- Limitations of correlation.
+- Correlation does not imply causation.
+
+### Challenges Faced
+
+- The Week 1 stats_utils.py module was unavailable,
+  so I created a new statistics module.
+- Understanding skewness and kurtosis formulas.
+- Interpreting correlation results correctly.
+
+### Doubts / Areas for Improvement
+
+- When to use Pearson and Spearman correlation.
+- Identifying nonlinear relationships in real datasets.
+- Understanding advanced statistical formulas.
+
+### Deliverables
+
+- descriptive_stats.ipynb
+- stats_utils.py
