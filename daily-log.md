@@ -300,3 +300,41 @@ Today I learned that data visualisation is not just about creating charts. It is
 
 - descriptive_stats.ipynb
 - stats_utils.py
+
+### What I Completed Today
+
+- Learned the fundamental rules of probability.
+- Compared mathematical probability with 100,000 simulations.
+- Applied Bayes' Theorem to real-world problems.
+- Practised Binomial and Poisson distributions.
+- Calculated Normal distribution probabilities and percentiles.
+- Visualised the 68-95-99.7 empirical rule.
+- Demonstrated the Central Limit Theorem using 5,000 samples.
+- Created probability plots using Matplotlib and SciPy.
+
+### Challenges Faced
+
+- Understanding the difference between PMF, PDF, CDF and PPF.
+- Identifying when to use the complement rule.
+- Understanding the difference between sample size and number of samples.
+- Understanding how sample size affects standard error.
+
+### Questions or Doubts
+
+- How can we select the appropriate probability distribution for real-world data?
+- How large should a sample be for the Central Limit Theorem to work effectively?
+
+### Key Learnings
+
+I learned how probability distributions help us understand
+uncertainty and predict possible outcomes. I also learned
+how increasing the sample size reduces the variability
+of sample means.
+
+### Tools and Libraries Used
+
+- Python
+- NumPy
+- SciPy
+- Matplotlib
+- Jupyter Notebook
