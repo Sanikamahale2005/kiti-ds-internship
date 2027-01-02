@@ -338,3 +338,53 @@ of sample means.
 - SciPy
 - Matplotlib
 - Jupyter Notebook
+
+
+### What I Completed Today
+
+- Calculated 95% confidence intervals using the
+  formula method and bootstrapping.
+- Performed 2,000 bootstrap resamples.
+- Conducted Welch's t-test to compare math scores.
+- Calculated mean differences and Cohen's d.
+- Performed one-way ANOVA to compare education groups.
+- Applied the Chi-Square test of independence.
+- Simulated an A/B test with 16,000 users.
+- Calculated conversion rates, lift and confidence intervals.
+- Simulated 1,000 A/A tests to demonstrate the peeking problem.
+
+### Challenges Faced
+
+- Understanding the difference between standard
+  deviation and standard error.
+- Selecting the appropriate statistical test.
+- Understanding p-values and hypothesis testing.
+- Calculating and interpreting effect sizes.
+- Understanding how repeated testing increases
+  false positive rates.
+
+### Questions or Doubts
+
+- How can we determine the required sample size
+  for an A/B test?
+- How can we monitor experiments without increasing
+  false positive rates?
+- When should non-parametric tests be preferred?
+
+### Key Learnings
+
+I learned how to use sample data to draw conclusions
+about populations and make data-driven decisions.
+
+I also learned that statistical significance does
+not always imply practical importance.
+
+### Tools and Libraries Used
+
+- Python
+- Pandas
+- NumPy
+- SciPy
+- Statsmodels
+- Matplotlib
+- Jupyter Notebook
